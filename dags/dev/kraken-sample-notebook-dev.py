@@ -19,7 +19,7 @@ with DAG(
 ):
     DockerOperator(
         task_id="run_job",
-        image='ghcr.io/rayan-kraken/kraken-sample-notebook@sha256:74fb5aa674262d8249351dc480b87957c27ab4c6f9dabf2e3f49712ab7eca884',
+        image='ghcr.io/rayan-kraken/kraken-sample-notebook@sha256:cbb5a6d231b71825a2f6d334fbcbed222d44ccd6e2183115d3836c8c5a7d7985',
         environment={},
         execution_timeout=timedelta(minutes=30),
         mount_tmp_dir=False,
