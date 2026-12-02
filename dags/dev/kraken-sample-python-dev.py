@@ -1,7 +1,7 @@
 """DAG généré par Kraken : ne pas modifier à la main.
 
 Source : https://github.com/Rayan-Kraken/kraken-sample-python
-Commit : 97c9a571c0346b274f16705bf2edf863749318ae
+Commit : 588efdc581b1e251faff867110a7b2d8538767d2
 """
 
 from datetime import datetime, timedelta
@@ -15,11 +15,11 @@ with DAG(
     start_date=datetime(2026, 1, 1),
     catchup=False,
     default_args={"retries": 2, "retry_delay": timedelta(minutes=5)},
-    tags=['kraken', 'python', 'env:dev', 'commit:97c9a571c0346b274f16705bf2edf863749318ae'],
+    tags=['kraken', 'python', 'env:dev', 'commit:588efdc581b1e251faff867110a7b2d8538767d2'],
 ):
     DockerOperator(
         task_id="run_job",
-        image='ghcr.io/rayan-kraken/kraken-sample-python@sha256:7bf214736b3ca72d62793aa18496c18faae97eed2aafd85568ec089eef0cb719',
+        image='ghcr.io/rayan-kraken/kraken-sample-python@sha256:51331e0c7f87d9bdd508071ae29d725c9144dfeef3912a38ea2c4ef93668b688',
         environment={},
         execution_timeout=timedelta(minutes=30),
         mount_tmp_dir=False,
